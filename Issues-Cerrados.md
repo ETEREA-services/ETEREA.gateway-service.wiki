@@ -1,5 +1,64 @@
 # Issues Cerrados - Servicio Core
 
+## #20: feat(release): release v1.1.0
+**Creado:** 2025-06-30T19:37:57+00:00
+**Cerrado:** 2025-06-30T19:39:53+00:00
+
+**Milestone:** Update
+
+**Labels:** documentation, dependencies, feature
+
+## Descripción
+Este Pull Request marca el lanzamiento de la versión `1.1.0` del servicio `eterea.gateway-service`. Incluye nuevas funcionalidades y actualizaciones de dependencias importantes.
+
+## Cambios Realizados
+- Implementación de un sistema avanzado de monitoreo y métricas.
+- Actualización de dependencias y mejoras en la infraestructura.
+- Actualización de la versión `spring-boot-starter-parent` de `3.4.5` a `3.5.3`.
+- Actualización de la versión `spring-cloud.version` de `2024.0.1` a `2025.0.0`.
+- Actualización de `CHANGELOG.md` y `README.md` para reflejar estos cambios.
+
+## Impacto Potencial
+Las actualizaciones de dependencias podrían introducir cambios de comportamiento o requerir ajustes menores en el futuro. Se recomienda una revisión exhaustiva.
+
+## Verificación
+Para verificar los cambios localmente:
+1.  Asegúrate de estar en la rama `19-update-to-v110-monitoring-and-infrastructure-improvements`.
+2.  Construye el proyecto: `mvn clean install`
+3.  Ejecuta el servicio: `mvn spring-boot:run`
+4.  Verifica que el servicio se inicie correctamente y que los endpoints de Actuator (`/actuator/health`, `/actuator/info`, `/actuator/metrics`) estén accesibles.
+
+## Notas Adicionales
+Este PR resuelve la issue #19.
+
+---
+
+## #19: Update to v1.1.0: Monitoring and Infrastructure Improvements
+**Creado:** 2025-06-30T19:12:10+00:00
+**Cerrado:** 2025-06-30T19:39:54+00:00
+
+**Milestone:** Update
+
+**Labels:** documentation, dependencies, feature
+
+This issue tracks the release of version `1.1.0` of the `eterea.gateway-service`.
+
+**Key Changes:**
+
+*   **New Features:**
+    *   Implemented advanced monitoring and metrics system.
+    *   Updated dependencies and improved infrastructure.
+
+**Dependency Updates (from `pom.xml`):**
+*   `spring-boot-starter-parent`: `3.4.5` -> `3.5.3`
+*   `spring-cloud.version`: `2024.0.0` -> `2025.0.0`
+
+**Relevant Commits:**
+*   `feat(monitoring): implementar sistema de métricas avanzadas`
+*   `feat: actualiza dependencias y mejora infraestructura`
+
+---
+
 ## #18: feat(monitoring): implementar sistema de métricas avanzadas
 **Creado:** 2025-05-20T09:02:57+00:00
 **Cerrado:** 2025-05-20T09:04:03+00:00
