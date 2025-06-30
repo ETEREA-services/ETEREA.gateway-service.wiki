@@ -1,5 +1,61 @@
 # Issues Cerrados - Servicio Core
 
+## #22: build(deps): update Spring Boot/Cloud and gateway config
+**Creado:** 2025-06-30T23:38:36+00:00
+**Cerrado:** 2025-06-30T23:43:22+00:00
+
+**Milestone:** Update
+
+**Labels:** documentation, configuration, dependencies
+
+## Descripción
+Este Pull Request actualiza las dependencias de Spring Boot y Spring Cloud, y ajusta la configuración del gateway para la versión 1.1.0. Resuelve la issue #21.
+
+## Cambios Realizados
+- Actualización de las versiones de Spring Boot (a 3.5.3) y Spring Cloud (a 2025.0.0) en `README.md`.
+- Adición de la entrada "v1.1.0 Release" en la sección de "Recent Changes" del `README.md`.
+- Refactorización de la configuración del gateway en `src/main/resources/bootstrap.yml`, moviendo `discovery.locator` y `routes` bajo `server.webflux` para alinearse con las nuevas versiones.
+
+## Impacto Potencial
+- Los cambios en la configuración del gateway podrían requerir una revisión cuidadosa para asegurar que el enrutamiento y el descubrimiento de servicios sigan funcionando como se espera.
+
+## Verificación
+1.  Asegúrate de estar en la rama `21-release-v110-readme-and-gateway-configuration-updates`.
+2.  Construye el proyecto: `mvn clean install`
+3.  Ejecuta el servicio: `mvn spring-boot:run`
+4.  Verifica que el gateway se inicie correctamente y que las rutas configuradas sean accesibles.
+5.  Revisa el `README.md` para confirmar las versiones actualizadas.
+
+## Notas Adicionales
+Este PR es parte del proceso de lanzamiento de la versión 1.1.0.
+
+
+---
+
+## #21: Release v1.1.0: README and Gateway Configuration Updates
+**Creado:** 2025-06-30T23:32:29+00:00
+**Cerrado:** 2025-06-30T23:43:23+00:00
+
+**Milestone:** Update
+
+**Labels:** documentation, configuration, dependencies, feature
+
+This issue tracks the changes introduced with the v1.1.0 release.
+
+**Changes in `README.md`:**
+- Updated Spring Boot version from 3.4.5 to 3.5.3.
+- Updated Spring Cloud version from 2024.0.1 to 2025.0.0.
+- Added "v1.1.0 Release" entry to the "Recent Changes" section.
+
+**Changes in `src/main/resources/bootstrap.yml`:**
+- Modified Spring Cloud Gateway configuration, specifically moving `discovery.locator` and `routes` under `server.webflux`. This reflects an update to the gateway's configuration structure.
+
+**Relevant Commit:**
+- `9098d89` - feat(release): release v1.1.0
+
+
+---
+
 ## #20: feat(release): release v1.1.0
 **Creado:** 2025-06-30T19:37:57+00:00
 **Cerrado:** 2025-06-30T19:39:53+00:00
